@@ -1,0 +1,43 @@
+Process Workbench — End User License Agreement (EULA) and Disclaimer
+
+Copyright (c) 2026 foisic0-ux. All rights reserved.
+
+1. GRANT OF LICENSE
+- Compiled Software: You are granted a non-exclusive, non-transferable,
+  royalty-free license to install and run the compiled binary software
+  ("ProcessWorkbench") solely for personal or commercial system administration,
+  diagnostics, and debugging purposes.
+- Public Plugin SDK: The public interface header and example files
+  (`plugin_api.h` and `example_plugin.cpp`) may be freely used, copied, and
+  modified to develop compatible plugins for Process Workbench.
+
+2. RESTRICTIONS
+- Prohibition of Reverse Engineering and Modification: You may not decompile,
+  disassemble, reverse engineer, patch, or modify the compiled binary files, nor
+  attempt to bypass built-in verification or security mechanisms (including the
+  plugin interface validation).
+- Prohibition of Unauthorized Use: You may not use the Software or develop
+  plugins to violate the Terms of Service or End User License Agreements of
+  third-party software (including online games and anti-cheat systems), perform
+  unauthorized interference with third-party processes, or bypass protection
+  systems.
+- No Commercial Redistribution: You may not sell, rent, lease, or distribute
+  modified versions of the Software without explicit written permission from the
+  author.
+
+3. DISCLAIMER OF WARRANTY & LIMITATION OF LIABILITY
+- "AS-IS" Provision: THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY
+  KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+  MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. THE
+  AUTHOR MAKES NO GUARANTEES OF UNINTERRUPTED OPERATION, ABSENCE OF ERRORS, OR
+  COMPATIBILITY WITH SPECIFIC SOFTWARE.
+- Responsibility for Third-Party Actions and Plugins: The author does not
+  control, review, verify, or assume any responsibility for the functionality,
+  safety, or legality of third-party plugins or libraries created or loaded by
+  users. All legal and technical responsibility rests solely with the plugin
+  authors and end users.
+- Limitation of Liability for Damages and Account Restrictions: IN NO EVENT
+  SHALL THE AUTHOR BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, OR
+  CONSEQUENTIAL DAMAGES, SYSTEM INSTABILITY, DATA LOSS, OR ACCOUNT RESTRICTIONS
+  (INCLUDING BANS IN GAMES OR ONLINE SERVICES) ARISING OUT OF OR IN CONNECTION
+  WITH THE USE OR INABILITY TO USE THE SOFTWARE OR THIRD-PARTY EXTENSIONS.
